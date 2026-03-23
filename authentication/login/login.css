@@ -1,0 +1,93 @@
+body {
+  background: linear-gradient(45deg, #2a7b9b 0%, #b857c7 50%, #ed53a8 100%);
+  background-attachment: fixed;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Hide the reveal button in Edge and Internet Explorer */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+/* Hide the reveal button in Chrome, Safari, and newer Brave/Opera versions */
+/* Note: Most Webkit browsers don't show this by default, 
+   but some password managers or extensions might trigger it. */
+input::-webkit-contacts-auto-fill-button,
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  display: none !important;
+}
+/* login form container */
+
+.login-form-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* input container */
+
+.input-container {
+  display: flex;
+  position: relative;
+}
+.input-container input {
+  width: 90%;
+  padding: 8px 40px 8px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  opacity: 0.7;
+}
+
+.input-container input:focus {
+  box-shadow: 0 0 5px #2f2f2f inset;
+}
+.input-label {
+  position: absolute;
+  cursor: pointer;
+  top: 50%;
+  transform: translate(20%, -50%);
+  z-index: 1;
+}
+/* login form button */
+
+.login-form button {
+  padding: 10px;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  background-color: aliceblue;
+  opacity: 0.7;
+}
+.login-form button:hover {
+  background-color: #2f2f2f;
+  color: aliceblue;
+}
+/* signup-suggestion container */
+.signup-suggestion-container {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  font-size: clamp(12px, 5vw, 16px);
+}
+
+:is(.signup-suggestion-container, .password-reset-suggestion-container) > a {
+  color: #010178;
+  cursor: pointer;
+}
+
+:is(.signup-suggestion-container, .password-reset-suggestion-container)
+  > a:hover {
+  text-decoration: underline;
+}

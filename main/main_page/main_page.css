@@ -1,0 +1,290 @@
+body {
+  background: linear-gradient(45deg, #2a7b9b 0%, #b857c7 50%, #ed53a8 100%);
+  background-attachment: fixed;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/* main-page */
+
+.main-page {
+  margin-top: 50px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.hamburger-menu {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  top: 5px;
+  left: 5px;
+  cursor: pointer;
+}
+.hamburger-menu > div {
+  width: 50px;
+  height: 10px;
+  background-color: #26292d;
+  opacity: 0.7;
+}
+/* menu */
+/* should be hidden */
+/* .menu {
+  width: fit-content;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+
+  gap: 10px;
+  list-style-type: none;
+  background-color: aliceblue;
+  color: #202020;
+  box-shadow: 0 0 4px black;
+  border-radius: 16px;
+  padding: 10px;
+}
+.menu > li {
+  cursor: pointer;
+  font-size: 20px;
+}
+.menu > li:hover {
+  color: #3b3b3b;
+} */
+
+/* kanban-board */
+
+.kanban-board {
+  width: max(900px, 60%);
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-direction: column;
+}
+
+/* kanban-form */
+
+.kanban-form {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.kanban-form input {
+  padding: 10px;
+  border-radius: 16px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  width: 80%;
+  background-color: snow;
+  opacity: 0.9;
+}
+
+.kanban-board button {
+  border: none;
+  outline: none;
+  border-radius: 16px;
+  font-size: 20px;
+  width: 20%;
+  background-color: snow;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* columns */
+
+.columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.column {
+  width: 30%;
+  border-radius: 16px;
+  padding: 15px;
+  background-color: snow;
+  height: min(400px, 100dvh);
+  opacity: 0.8;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.status {
+  text-align: center;
+}
+
+/* task */
+
+.task1 {
+  padding: 15px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  background-color: #64748b;
+}
+.task2 {
+  padding: 15px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 16px;
+  background-color: #2563eb;
+}
+
+.task3 {
+  padding: 15px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 16px;
+  background-color: #059669;
+}
+
+/* pomodoro timer */
+
+.pomodoro-timer {
+  /* width: 30%; */
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.pomo-container {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 4px solid white;
+  font-size: 50px;
+}
+
+.pomo-amount {
+  display: flex;
+  gap: 10px;
+}
+
+.pomo-amount > div {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #41df41;
+  border: 2px solid #26292d;
+  opacity: 0.9;
+}
+
+.set-pomos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.set-pomos button {
+  border: none;
+  outline: none;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 16px;
+  cursor: pointer;
+  background-color: snow;
+  color: #303234;
+  opacity: 0.9;
+}
+.set-pomos button:hover {
+  background-color: #303234;
+  color: snow;
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.play-musics {
+  border-radius: 5px;
+  padding: 5px;
+  text-align: center;
+  background-color: #303234;
+  opacity: 0.9;
+  color: snow;
+}
+
+.play-musics:hover {
+  cursor: pointer;
+  background-color: snow;
+  color: #303234;
+}
+/* ------------------responsive styles------------------ */
+
+/* --- Desktop & Tablet Refinements --- */
+@media (max-width: 1200px) {
+  .main-page {
+    flex-direction: column; /* Stack the Kanban and Pomodoro vertically */
+    align-items: center;
+    margin: 60px auto;
+  }
+
+  .kanban-board {
+    width: 95%; /* Use more screen real estate */
+  }
+}
+
+/* --- Mobile / Small Tablet (768px and down) --- */
+@media (max-width: 768px) {
+  .main-page {
+    gap: 30px;
+    padding: 10px;
+  }
+
+  /* Fix the Kanban Board width */
+  .kanban-board {
+    width: 100%;
+  }
+
+  /* Stack the columns vertically */
+  .columns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    width: 100%; /* Columns now take full width */
+    height: auto; /* Let content determine height */
+    min-height: 200px;
+  }
+
+  /* Make the form inputs stack if they get too cramped */
+  .kanban-form {
+    flex-direction: column;
+  }
+
+  .kanban-form input,
+  .kanban-board button {
+    width: 100%;
+  }
+
+  /* Scale down the Pomodoro for small screens */
+  .pomo-container {
+    width: 150px;
+    height: 150px;
+    font-size: 35px;
+  }
+}

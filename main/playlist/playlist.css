@@ -1,0 +1,65 @@
+body {
+  background: linear-gradient(45deg, #2a7b9b 0%, #b857c7 50%, #ed53a8 100%);
+  background-attachment: fixed;
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.playlist-container {
+  margin: 5rem auto;
+  width: min(500px, 95%);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #e6d8c3;
+  opacity: 0.8;
+  border-radius: 16px;
+  padding: 15px;
+}
+
+.input-field-container {
+  padding: 10px;
+}
+
+.input-field-container input {
+  border: 2px solid;
+  padding: 10px;
+  width: min(300px, 80%);
+}
+
+.list-container {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.music {
+  background-color: #2c3232;
+  color: white;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.music button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #ffffff;
+}
+
+.music:hover {
+  background-color: #3c4242;
+}
